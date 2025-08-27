@@ -1,5 +1,3 @@
-# 🧠 Skills Needed to Become an AI Expert  
-
 Welcome! This curriculum is designed as a roadmap for becoming an **AI Expert**.  
 It’s structured into **Subjects → Topics → Examples → Practice → Labs** so you can learn step by step.  
 
